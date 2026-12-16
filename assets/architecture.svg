@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="446" viewBox="0 0 1080 446" role="img" aria-labelledby="title desc"><title id="title">八字问答的工作流程</title><desc id="desc">读入排盘和问题，核对原局，按问题选取判断卡，核实各张卡的条件，回到具体处境回答。资料更新后回到原局复核。</desc>
+<rect x="0" y="0" width="1080" height="446" rx="14" fill="#f5f4ec" stroke="none"/>
+<text x="30" y="45" font-family="Noto Serif SC, Songti SC, STSong, SimSun, serif" text-anchor="start" font-size="22" letter-spacing="1" font-weight="700" fill="#103e3b">三类资料</text>
+<text x="31" y="74" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#246457">200 张判断卡</text>
+<rect x="218" y="19" width="260" height="79" rx="7" fill="#e1ebe2" stroke="none"/>
+<text x="236" y="51" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="19" letter-spacing="0" font-weight="700" fill="#103e3b">教材  ·  176 张</text>
+<text x="236" y="78" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#43665a">版次、印刷页与 PDF 页</text>
+<rect x="505" y="19" width="260" height="79" rx="7" fill="#e1ebe2" stroke="none"/>
+<text x="523" y="51" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="19" letter-spacing="0" font-weight="700" fill="#103e3b">课程  ·  9 张</text>
+<text x="523" y="78" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#43665a">讲次与课例前提</text>
+<rect x="792" y="19" width="260" height="79" rx="7" fill="#e1ebe2" stroke="none"/>
+<text x="810" y="51" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="19" letter-spacing="0" font-weight="700" fill="#103e3b">播客  ·  15 张</text>
+<text x="810" y="78" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#43665a">集号与提问方式</text>
+<path d="M348 98V115H922V98M635 98V115" fill="none" stroke="#6b8b7f" stroke-width="1.6" opacity="1"/>
+<path d="M540 115V146" fill="none" stroke="#6b8b7f" stroke-width="1.7" opacity="1"/>
+<path d="M535 140l5 8 5 -8Z" fill="#6b8b7f" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="28" y="150" width="180" height="141" rx="8" fill="#fffefa" stroke="#d2dcd1"/>
+<text x="44" y="178" font-family="Georgia, serif" text-anchor="start" font-size="17" letter-spacing="1.5" font-weight="600" fill="#a33c26">01</text>
+<text x="44" y="211" font-family="Noto Serif SC, Songti SC, STSong, SimSun, serif" text-anchor="start" font-size="22" letter-spacing="0.4" font-weight="700" fill="#103e3b">读入问题</text>
+<text x="44" y="244" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">确认四柱和时辰</text>
+<text x="44" y="268" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">问相遇还是心动</text>
+<path d="M208 220H235" fill="none" stroke="#6b8b7f" stroke-width="1.7" opacity="1"/>
+<path d="M229 215l8 5 -8 5Z" fill="#6b8b7f" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="239" y="150" width="180" height="141" rx="8" fill="#fffefa" stroke="#d2dcd1"/>
+<text x="255" y="178" font-family="Georgia, serif" text-anchor="start" font-size="17" letter-spacing="1.5" font-weight="600" fill="#a33c26">02</text>
+<text x="255" y="211" font-family="Noto Serif SC, Songti SC, STSong, SimSun, serif" text-anchor="start" font-size="22" letter-spacing="0.4" font-weight="700" fill="#103e3b">核对原局</text>
+<text x="255" y="244" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">定位干支与十神</text>
+<text x="255" y="268" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">标明缺失的字</text>
+<path d="M419 220H446" fill="none" stroke="#6b8b7f" stroke-width="1.7" opacity="1"/>
+<path d="M440 215l8 5 -8 5Z" fill="#6b8b7f" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="450" y="150" width="180" height="141" rx="8" fill="#103e3b" stroke="#103e3b"/>
+<text x="466" y="178" font-family="Georgia, serif" text-anchor="start" font-size="17" letter-spacing="1.5" font-weight="600" fill="#f2c09a">03</text>
+<text x="466" y="211" font-family="Noto Serif SC, Songti SC, STSong, SimSun, serif" text-anchor="start" font-size="22" letter-spacing="0.4" font-weight="700" fill="#fffefa">按问题选卡</text>
+<text x="466" y="244" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#e5efe1">对照教材和例子</text>
+<text x="466" y="268" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#e5efe1">检查适用条件</text>
+<path d="M630 220H657" fill="none" stroke="#6b8b7f" stroke-width="1.7" opacity="1"/>
+<path d="M651 215l8 5 -8 5Z" fill="#6b8b7f" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="661" y="150" width="180" height="141" rx="8" fill="#fffefa" stroke="#d2dcd1"/>
+<text x="677" y="178" font-family="Georgia, serif" text-anchor="start" font-size="17" letter-spacing="1.5" font-weight="600" fill="#a33c26">04</text>
+<text x="677" y="211" font-family="Noto Serif SC, Songti SC, STSong, SimSun, serif" text-anchor="start" font-size="22" letter-spacing="0.4" font-weight="700" fill="#103e3b">比较岁运</text>
+<text x="677" y="244" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">问时间才加入</text>
+<text x="677" y="268" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">分清运、年和原局</text>
+<path d="M841 220H868" fill="none" stroke="#6b8b7f" stroke-width="1.7" opacity="1"/>
+<path d="M862 215l8 5 -8 5Z" fill="#6b8b7f" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="872" y="150" width="180" height="141" rx="8" fill="#fffefa" stroke="#d2dcd1"/>
+<text x="888" y="178" font-family="Georgia, serif" text-anchor="start" font-size="17" letter-spacing="1.5" font-weight="600" fill="#a33c26">05</text>
+<text x="888" y="211" font-family="Noto Serif SC, Songti SC, STSong, SimSun, serif" text-anchor="start" font-size="22" letter-spacing="0.4" font-weight="700" fill="#103e3b">回答与回查</text>
+<text x="888" y="244" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">说明依据和限制</text>
+<text x="888" y="268" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="16" letter-spacing="0" font-weight="500" fill="#425d55">给出下一步建议</text>
+<path d="M962 291V327H329V294" fill="none" stroke="#a04430" stroke-width="1.5" opacity="1"/>
+<path d="M324 300l5 -8 5 8Z" fill="#a04430" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="478" y="308" width="343" height="36" rx="0" fill="#f5f4ec" stroke="none"/>
+<text x="650" y="333" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" font-size="17" letter-spacing="0" font-weight="500" fill="#a33c26">时辰或事实有变，撤回受影响的推断</text>
+<path d="M28 363H1052" fill="none" stroke="#d2dacc" stroke-width="1" opacity="1"/>
+<text x="31" y="409" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="18" letter-spacing="0" font-weight="700" fill="#103e3b">可选脚本</text>
+<text x="148" y="409" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="17" letter-spacing="0" font-weight="500" fill="#47665c">核对干支、配对和候选卡</text>
+<path d="M518 388v24" fill="none" stroke="#bfccbe" stroke-width="1" opacity="1"/>
+<text x="554" y="409" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="18" letter-spacing="0" font-weight="700" fill="#103e3b">对话模型</text>
+<text x="671" y="409" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="start" font-size="17" letter-spacing="0" font-weight="500" fill="#47665c">核实条件，结合当事人的处境作答</text>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "八字问答 · 感情姻缘"
+  short_description: "用梁湘润和《八万七千问》的方法看原局与岁运，支持感情姻缘、双人合盘和出处回查"
+  default_prompt: "用 $bazi-wenda 看我上传的八字，结合我的处境回答我最关心的问题。"
